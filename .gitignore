@@ -2,3 +2,9 @@ git status
 git add .
 git commit -m "Finalize lr_fe pipeline with OOF threshold and reload check"
 git push
+git init
+git add .
+git commit -m "Add baseline and FE classification notebook with OOF thresholding"
+git branch -M main
+git remote add origin https://github.com/vyomeshrshetty21-bot/ml-threshold-experiment.git
+git push -u origin main
